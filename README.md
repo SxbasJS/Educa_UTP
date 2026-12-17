@@ -105,6 +105,10 @@ Notas:
   - Manual de Configuración del Sistema: 🔗 [https://www.canva.com/design/DAGrml6Lw9g/n8VBMdj-ZYGuBIVIqOoZ5A/edit?utm_content=DAGrml6Lw9g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton](https://www.canva.com/design/DAGrml6Lw9g/n8VBMdj-ZYGuBIVIqOoZ5A/edit?utm_content=DAGrml6Lw9g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
   - Informe Técnico Final: 🔗 [https://docs.google.com/document/d/1QMc6lNx3wYpxX6T8HdyHsvHeflYodN-t/edit?usp=sharing&ouid=112056978032541725199&rtpof=true&sd=true](https://docs.google.com/document/d/1QMc6lNx3wYpxX6T8HdyHsvHeflYodN-t/edit?usp=sharing&ouid=112056978032541725199&rtpof=true&sd=true)
 
-🔗 **Repositorio GitHub**: [github.com/SergioChiquinta/Educa-UTP](https://github.com/SergioChiquinta/Educa-UTP)
+
+## Colaboradores del Proyecto
+- Palacios Valencia, Sebastian
+- Chiquinta Veramendi, Sergio
+- Chocce Calderon, Oscar
 
 ---
